@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RL Traffic Controller Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🤖 Reinforcement Learning Traffic Controller</h1>
+        <div class="controls">
+            <button id="sendRequestBtn" class="btn-primary">⚡ Send Traffic Burst</button>
+            <span id="globalCount">Total Requests: 0</span>
+        </div>
+    </header>
+
+    <main>
+        <!-- Server Monitoring Grid -->
+        <section class="server-grid" id="serverGrid"></section>
+
+        <!-- Live Live Logs -->
+        <section class="log-container">
+            <h2>📜 Real-Time AI Routing Logs</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Req ID</th>
+                        <th>Assigned Server</th>
+                        <th>Response Latency</th>
+                        <th>Reward Unit</th>
+                        <th>Health Status</th>
+                    </tr>
+                </thead>
+                <tbody id="logTableBody">
+                    <tr><td colspan="5" style="text-align:center;">Awaiting traffic requests...</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

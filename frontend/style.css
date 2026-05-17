@@ -1,0 +1,96 @@
+:root {
+    --bg-dark: #0f172a;
+    --card-dark: #1e293b;
+    --accent-blue: #38bdf8;
+    --green: #4ade80;
+    --red: #f87171;
+    --text-main: #f8fafc;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    margin: 0;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--card-dark);
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.btn-primary {
+    background-color: var(--accent-blue);
+    color: #000;
+    border: none;
+    padding: 12px 24px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: transform 0.1s ease;
+}
+
+.btn-primary:active { transform: scale(0.97); }
+
+.server-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.server-card {
+    background-color: var(--card-dark);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.3);
+    border: 1px solid #334155;
+}
+
+.progress-bar-container {
+    background-color: #0f172a;
+    border-radius: 20px;
+    height: 15px;
+    width: 100%;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.progress-bar {
+    height: 100%;
+    transition: width 0.4s ease, background-color 0.3s ease;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.status-healthy { background: rgba(74, 222, 128, 0.2); color: var(--green); }
+.status-overloaded { background: rgba(248, 113, 113, 0.2); color: var(--red); }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--card-dark);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #334155;
+}
+
+th { background-color: #334155; color: var(--accent-blue); }
+
